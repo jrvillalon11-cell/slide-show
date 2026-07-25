@@ -1,0 +1,718 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>Respiratory System - Grey's Anatomy Theme</title>\
+    <style>\
+        * \{\
+            margin: 0;\
+            padding: 0;\
+            box-sizing: border-box;\
+        \}\
+\
+        body \{\
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);\
+            display: flex;\
+            justify-content: center;\
+            align-items: center;\
+            min-height: 100vh;\
+            padding: 20px;\
+        \}\
+\
+        .presentation-container \{\
+            width: 100%;\
+            max-width: 1000px;\
+            background: linear-gradient(to bottom, #2a2a2a, #1f1f1f);\
+            border: 2px solid #4a4a4a;\
+            border-radius: 10px;\
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.1);\
+            overflow: hidden;\
+        \}\
+\
+        .slide \{\
+            display: none;\
+            padding: 40px;\
+            min-height: 650px;\
+            background: linear-gradient(135deg, rgba(42, 42, 42, 0.95), rgba(31, 31, 31, 0.95));\
+            color: #e0e0e0;\
+            animation: fadeIn 0.5s ease-in;\
+            border-bottom: 1px solid #4a4a4a;\
+        \}\
+\
+        .slide.active \{\
+            display: flex;\
+            flex-direction: column;\
+            justify-content: center;\
+        \}\
+\
+        @keyframes fadeIn \{\
+            from \{\
+                opacity: 0;\
+            \}\
+            to \{\
+                opacity: 1;\
+            \}\
+        \}\
+\
+        .slide h1 \{\
+            font-size: 3em;\
+            margin-bottom: 20px;\
+            color: #b8b8b8;\
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);\
+            font-weight: 300;\
+            letter-spacing: 2px;\
+        \}\
+\
+        .slide h2 \{\
+            font-size: 2.2em;\
+            margin-bottom: 25px;\
+            color: #a0a0a0;\
+            border-left: 5px solid #7a9fb5;\
+            padding-left: 20px;\
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);\
+        \}\
+\
+        .slide h3 \{\
+            font-size: 1.6em;\
+            margin-top: 15px;\
+            margin-bottom: 12px;\
+            color: #888888;\
+        \}\
+\
+        .slide p, .slide li \{\
+            font-size: 1.1em;\
+            line-height: 1.7;\
+            margin-bottom: 12px;\
+            color: #d0d0d0;\
+        \}\
+\
+        .slide ul \{\
+            margin-left: 30px;\
+        \}\
+\
+        .slide li \{\
+            margin-bottom: 10px;\
+        \}\
+\
+        .slide li strong \{\
+            color: #a8c5d8;\
+        \}\
+\
+        .title-slide \{\
+            text-align: center;\
+            background: linear-gradient(135deg, rgba(25, 25, 25, 0.98), rgba(40, 40, 40, 0.98));\
+        \}\
+\
+        .title-slide h1 \{\
+            font-size: 4em;\
+            margin-bottom: 10px;\
+            color: #9db4c4;\
+        \}\
+\
+        .title-slide .subtitle \{\
+            font-size: 1.8em;\
+            color: #7a9fb5;\
+            font-weight: 300;\
+            margin-bottom: 40px;\
+        \}\
+\
+        .title-slide .presenter \{\
+            font-size: 1.5em;\
+            color: #9db4c4;\
+            margin-top: 50px;\
+            font-weight: 300;\
+            letter-spacing: 1px;\
+        \}\
+\
+        .title-slide .divider \{\
+            width: 100px;\
+            height: 2px;\
+            background: linear-gradient(to right, transparent, #7a9fb5, transparent);\
+            margin: 30px auto;\
+        \}\
+\
+        .controls \{\
+            display: flex;\
+            justify-content: space-between;\
+            align-items: center;\
+            padding: 20px 40px;\
+            background: linear-gradient(to right, #1a1a1a, #2a2a2a);\
+            border-top: 1px solid #4a4a4a;\
+        \}\
+\
+        button \{\
+            background: linear-gradient(135deg, #4a5f7f, #3a4f6f);\
+            color: #d0d0d0;\
+            border: 1px solid #5a7f9f;\
+            padding: 12px 24px;\
+            font-size: 1em;\
+            border-radius: 5px;\
+            cursor: pointer;\
+            transition: all 0.3s ease;\
+            font-weight: 500;\
+        \}\
+\
+        button:hover \{\
+            background: linear-gradient(135deg, #5a7f9f, #4a6f8f);\
+            border-color: #7a9fbf;\
+            box-shadow: 0 0 10px rgba(122, 159, 191, 0.3);\
+        \}\
+\
+        button:active \{\
+            transform: scale(0.98);\
+        \}\
+\
+        .slide-counter \{\
+            color: #a0a0a0;\
+            font-size: 1.1em;\
+            font-weight: 500;\
+        \}\
+\
+        .content-box \{\
+            background: rgba(0, 0, 0, 0.3);\
+            border-left: 4px solid #7a9fb5;\
+            padding: 20px;\
+            margin: 15px 0;\
+            border-radius: 3px;\
+        \}\
+\
+        .slide-layout \{\
+            display: grid;\
+            grid-template-columns: 1fr 1fr;\
+            gap: 30px;\
+            align-items: center;\
+        \}\
+\
+        .slide-content \{\
+            display: flex;\
+            flex-direction: column;\
+            justify-content: center;\
+        \}\
+\
+        .visual-aid \{\
+            display: flex;\
+            justify-content: center;\
+            align-items: center;\
+        \}\
+\
+        svg \{\
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4));\
+        \}\
+\
+        .fun-fact \{\
+            background: rgba(122, 159, 191, 0.1);\
+            border: 2px solid #7a9fb5;\
+            padding: 15px;\
+            margin: 15px 0;\
+            border-radius: 5px;\
+            color: #a8c5d8;\
+            font-style: italic;\
+        \}\
+\
+        .disease-box \{\
+            background: rgba(30, 20, 20, 0.3);\
+            border-left: 4px solid #c47070;\
+            padding: 12px;\
+            margin: 10px 0;\
+            border-radius: 3px;\
+        \}\
+\
+        .disease-box strong \{\
+            color: #d08a8a;\
+        \}\
+\
+        .interaction-item \{\
+            background: rgba(20, 30, 40, 0.3);\
+            border-left: 4px solid #7a9fb5;\
+            padding: 12px;\
+            margin: 10px 0;\
+            border-radius: 3px;\
+        \}\
+\
+        .centered-content \{\
+            text-align: center;\
+        \}\
+\
+        @media (max-width: 1024px) \{\
+            .slide-layout \{\
+                grid-template-columns: 1fr;\
+                gap: 20px;\
+            \}\
+\
+            .slide h2 \{\
+                font-size: 1.8em;\
+            \}\
+\
+            .slide p, .slide li \{\
+                font-size: 1em;\
+            \}\
+\
+            .slide \{\
+                padding: 30px 25px;\
+                min-height: auto;\
+            \}\
+        \}\
+    </style>\
+</head>\
+<body>\
+    <div class="presentation-container">\
+        <!-- Slide 1: Title -->\
+        <div class="slide active title-slide">\
+            <h1>THE RESPIRATORY SYSTEM</h1>\
+            <div class="divider"></div>\
+            <p class="subtitle">Structure, Function & Clinical Significance</p>\
+            <p class="presenter">Presented by: jrvillalon11-cell</p>\
+        </div>\
+\
+        <!-- Slide 2: Why Respiratory System -->\
+        <div class="slide">\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <h2>Why Did I Pick the Respiratory System?</h2>\
+                    <p>Well in simple terms we need it to live.</p>\
+                    <p>It's no secret the human body needs air to breathe. Me and you breathe in oxygen and exhale carbon dioxide\'97it's the process known as respiration, or breathing.</p>\
+                    <div class="content-box">\
+                        <p style="margin: 0;"><strong>The bottom line:</strong> Without respiration, our cells cannot produce the energy needed for life itself.</p>\
+                    </div>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="250" height="250" viewBox="0 0 250 250">\
+                        <!-- Lungs outline -->\
+                        <ellipse cx="80" cy="120" rx="35" ry="60" fill="none" stroke="#7a9fb5" stroke-width="3"/>\
+                        <ellipse cx="170" cy="120" rx="35" ry="60" fill="none" stroke="#7a9fb5" stroke-width="3"/>\
+                        <!-- Trachea -->\
+                        <rect x="115" y="30" width="20" height="90" fill="none" stroke="#7a9fb5" stroke-width="3" rx="10"/>\
+                        <!-- Arrow O2 in -->\
+                        <path d="M 125 10 L 125 25" stroke="#4a9d6f" stroke-width="3" marker-end="url(#arrowhead-in)" fill="none"/>\
+                        <text x="135" y="20" font-size="12" fill="#4a9d6f" font-weight="bold">O\uc0\u8322 </text>\
+                        <!-- Arrow CO2 out -->\
+                        <path d="M 125 25 L 125 10" stroke="#d08a8a" stroke-width="3" marker-end="url(#arrowhead-out)" fill="none"/>\
+                        <text x="135" y="35" font-size="12" fill="#d08a8a" font-weight="bold">CO\uc0\u8322 </text>\
+                        <!-- Heart -->\
+                        <circle cx="125" cy="180" r="20" fill="none" stroke="#c47070" stroke-width="2"/>\
+                        <path d="M 115 170 Q 110 160 105 165 Q 100 170 110 180 Q 100 190 105 195 Q 110 200 115 190 Z" fill="#c47070" opacity="0.5"/>\
+                        <!-- Defs for arrows -->\
+                        <defs>\
+                            <marker id="arrowhead-in" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">\
+                                <polygon points="0 0 10 5 0 10" fill="#4a9d6f"/>\
+                            </marker>\
+                            <marker id="arrowhead-out" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">\
+                                <polygon points="10 0 0 5 10 10" fill="#d08a8a"/>\
+                            </marker>\
+                        </defs>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 3: Primary Function -->\
+        <div class="slide">\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <h2>What's the Primary Function?</h2>\
+                    <ul>\
+                        <li><strong>Inhaling fresh, rich air</strong> into the body for cellular energy.</li>\
+                        <li><strong>Exhaling carbon dioxide,</strong> a metabolic waste product. It also regulates blood pH and supports sense of smell.</li>\
+                    </ul>\
+                    <div class="fun-fact">\
+                        <strong>Fun Fact:</strong> The body breathes about 20,000 times a day. By the time we reach 70 years old, that's about 600 million breaths!\
+                    </div>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="250" height="250" viewBox="0 0 250 250">\
+                        <!-- Breathing cycle visualization -->\
+                        <!-- Inspiration -->\
+                        <circle cx="70" cy="80" r="50" fill="none" stroke="#7a9fb5" stroke-width="3" stroke-dasharray="5,5"/>\
+                        <text x="50" y="85" font-size="14" fill="#7a9fb5" font-weight="bold">Inspiration</text>\
+                        <text x="40" y="145" font-size="12" fill="#a8c5d8">Oxygen enters</text>\
+                        <!-- Expiration -->\
+                        <circle cx="180" cy="80" r="50" fill="none" stroke="#c47070" stroke-width="3" stroke-dasharray="5,5"/>\
+                        <text x="165" y="85" font-size="14" fill="#c47070" font-weight="bold">Expiration</text>\
+                        <text x="155" y="145" font-size="12" fill="#d08a8a">CO\uc0\u8322  exits</text>\
+                        <!-- Arrow between -->\
+                        <path d="M 120 80 L 130 80" stroke="#888888" stroke-width="2" marker-end="url(#arrowhead-gray)"/>\
+                        <!-- Diaphragm illustration -->\
+                        <path d="M 30 170 Q 30 190 70 200 Q 125 215 180 200 Q 220 190 220 170" fill="none" stroke="#a8c5d8" stroke-width="3"/>\
+                        <text x="85" y="230" font-size="12" fill="#a8c5d8">Diaphragm Movement</text>\
+                        <!-- Count visualization -->\
+                        <text x="50" y="250" font-size="13" fill="#888888" font-style="italic">~20,000 breaths/day</text>\
+                        <defs>\
+                            <marker id="arrowhead-gray" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">\
+                                <polygon points="0 0 10 5 0 10" fill="#888888"/>\
+                            </marker>\
+                        </defs>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 4: Constituent Organs -->\
+        <div class="slide">\
+            <h2>Constituent Organs</h2>\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <ul>\
+                        <li><strong>Nose/Nasal Cavity</strong> - Entry point</li>\
+                        <li><strong>Pharynx (Throat)</strong> - Shared pathway</li>\
+                        <li><strong>Larynx (Voice Box)</strong> - Sound production</li>\
+                        <li><strong>Trachea (Windpipe)</strong> - Main airway</li>\
+                        <li><strong>Lungs</strong> - Primary organs</li>\
+                    </ul>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="220" height="320" viewBox="0 0 220 320">\
+                        <!-- Nose -->\
+                        <ellipse cx="110" cy="25" rx="12" ry="15" fill="none" stroke="#7a9fb5" stroke-width="2"/>\
+                        <line x1="110" y1="40" x2="110" y2="50" stroke="#7a9fb5" stroke-width="2"/>\
+                        <text x="125" y="30" font-size="11" fill="#a8c5d8">Nose</text>\
+                        <!-- Pharynx -->\
+                        <ellipse cx="110" cy="65" rx="20" ry="15" fill="none" stroke="#7a9fb5" stroke-width="2"/>\
+                        <text x="135" y="70" font-size="11" fill="#a8c5d8">Pharynx</text>\
+                        <!-- Larynx -->\
+                        <rect x="100" y="85" width="20" height="15" fill="none" stroke="#7a9fb5" stroke-width="2" rx="3"/>\
+                        <text x="125" y="98" font-size="11" fill="#a8c5d8">Larynx</text>\
+                        <!-- Trachea -->\
+                        <path d="M 105 100 Q 100 120 100 140" fill="none" stroke="#7a9fb5" stroke-width="3"/>\
+                        <path d="M 115 100 Q 120 120 120 140" fill="none" stroke="#7a9fb5" stroke-width="3"/>\
+                        <circle cx="110" cy="120" r="3" fill="#7a9fb5"/>\
+                        <circle cx="110" cy="130" r="3" fill="#7a9fb5"/>\
+                        <text x="125" y="120" font-size="11" fill="#a8c5d8">Trachea</text>\
+                        <!-- Bronchi split -->\
+                        <path d="M 100 145 L 80 170" stroke="#7a9fb5" stroke-width="2"/>\
+                        <path d="M 120 145 L 140 170" stroke="#7a9fb5" stroke-width="2"/>\
+                        <!-- Left Lung -->\
+                        <ellipse cx="70" cy="210" rx="25" ry="40" fill="none" stroke="#7a9fb5" stroke-width="2"/>\
+                        <line x1="60" y1="190" x2="60" y2="230" stroke="#7a9fb5" stroke-width="1" opacity="0.5"/>\
+                        <line x1="70" y1="180" x2="70" y2="240" stroke="#7a9fb5" stroke-width="1" opacity="0.5"/>\
+                        <line x1="80" y1="190" x2="80" y2="230" stroke="#7a9fb5" stroke-width="1" opacity="0.5"/>\
+                        <text x="45" y="260" font-size="11" fill="#a8c5d8">Left Lung</text>\
+                        <!-- Right Lung -->\
+                        <ellipse cx="150" cy="210" rx="25" ry="40" fill="none" stroke="#7a9fb5" stroke-width="2"/>\
+                        <line x1="140" y1="185" x2="140" y2="235" stroke="#7a9fb5" stroke-width="1" opacity="0.5"/>\
+                        <line x1="150" y1="175" x2="150" y2="245" stroke="#7a9fb5" stroke-width="1" opacity="0.5"/>\
+                        <line x1="160" y1="185" x2="160" y2="235" stroke="#7a9fb5" stroke-width="1" opacity="0.5"/>\
+                        <text x="145" y="260" font-size="11" fill="#a8c5d8">Right Lung</text>\
+                        <!-- Connection lines -->\
+                        <line x1="110" y1="50" x2="110" y2="65" stroke="#888888" stroke-width="1" stroke-dasharray="2,2"/>\
+                        <line x1="110" y1="80" x2="110" y2="85" stroke="#888888" stroke-width="1" stroke-dasharray="2,2"/>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 5: Nose/Nasal Cavity -->\
+        <div class="slide">\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <h2>Nose/Nasal Cavity</h2>\
+                    <ul>\
+                        <li>The nose and nasal cavity are the body's <strong>first line of defense</strong> for the respiratory system.</li>\
+                        <li>Tiny hairs called <strong>cilia</strong> trap dust, pollen, bacteria, and other harmful particles before they travel deeper into the lungs.</li>\
+                        <li>The nasal cavity also <strong>warms the air to nearly body temperature.</strong> This is important because cold, dry air can irritate and damage the delicate tissues of the lungs.</li>\
+                        <li>By the time air leaves the nasal cavity, it has been <strong>cleaned, warmed, and humidified.</strong></li>\
+                    </ul>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="200" height="250" viewBox="0 0 200 250">\
+                        <!-- Nasal cavity cross-section -->\
+                        <ellipse cx="100" cy="60" rx="50" ry="35" fill="rgba(122, 159, 191, 0.1)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <!-- Septum -->\
+                        <line x1="100" y1="30" x2="100" y2="90" stroke="#a8c5d8" stroke-width="2"/>\
+                        <!-- Turbinates -->\
+                        <path d="M 70 50 Q 85 55 90 50" fill="none" stroke="#9db4c4" stroke-width="2"/>\
+                        <path d="M 110 50 Q 115 55 130 50" fill="none" stroke="#9db4c4" stroke-width="2"/>\
+                        <!-- Cilia (defense) -->\
+                        <line x1="60" y1="70" x2="50" y2="75" stroke="#4a9d6f" stroke-width="2"/>\
+                        <line x1="70" y1="75" x2="60" y2="82" stroke="#4a9d6f" stroke-width="2"/>\
+                        <line x1="130" y1="70" x2="140" y2="75" stroke="#4a9d6f" stroke-width="2"/>\
+                        <line x1="120" y1="75" x2="130" y2="82" stroke="#4a9d6f" stroke-width="2"/>\
+                        <text x="50" y="95" font-size="10" fill="#4a9d6f" font-weight="bold">Cilia</text>\
+                        <!-- Particles trapped -->\
+                        <circle cx="75" cy="55" r="3" fill="#d08a8a"/>\
+                        <circle cx="85" cy="60" r="2.5" fill="#d08a8a"/>\
+                        <circle cx="125" cy="55" r="3" fill="#d08a8a"/>\
+                        <text x="140" y="60" font-size="9" fill="#d08a8a">Particles</text>\
+                        <!-- Air flow arrow -->\
+                        <path d="M 100 20 L 100 30" stroke="#7a9fb5" stroke-width="3" marker-end="url(#arrowhead)"/>\
+                        <text x="105" y="25" font-size="11" fill="#7a9fb5">Air in</text>\
+                        <!-- Functions -->\
+                        <text x="10" y="130" font-size="11" fill="#a8c5d8" font-weight="bold">Functions:</text>\
+                        <text x="10" y="150" font-size="10" fill="#c0c0c0">\uc0\u10003  Filter particles</text>\
+                        <text x="10" y="170" font-size="10" fill="#c0c0c0">\uc0\u10003  Warm air</text>\
+                        <text x="10" y="190" font-size="10" fill="#c0c0c0">\uc0\u10003  Humidify air</text>\
+                        <defs>\
+                            <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">\
+                                <polygon points="0 0 10 5 0 10" fill="#7a9fb5"/>\
+                            </marker>\
+                        </defs>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 6: Pharynx -->\
+        <div class="slide">\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <h2>Pharynx (Throat)</h2>\
+                    <ul>\
+                        <li>The pharynx, commonly called the throat, is a <strong>muscular passageway</strong> located behind the nose and mouth.</li>\
+                        <li>The pharynx serves as a <strong>shared pathway for both the respiratory and digestive systems.</strong></li>\
+                        <li>Air traveling from the nose or mouth passes through the pharynx on its way to the lungs, while food and liquids also move through this area toward the esophagus.</li>\
+                    </ul>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="200" height="280" viewBox="0 0 200 280">\
+                        <!-- Nasal cavity -->\
+                        <ellipse cx="100" cy="40" rx="35" ry="20" fill="rgba(122, 159, 191, 0.1)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <text x="110" y="45" font-size="10" fill="#a8c5d8">Nose</text>\
+                        <!-- Oral cavity -->\
+                        <ellipse cx="100" cy="75" rx="35" ry="18" fill="rgba(122, 159, 191, 0.1)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <text x="110" y="80" font-size="10" fill="#a8c5d8">Mouth</text>\
+                        <!-- Pharynx - muscular tube -->\
+                        <path d="M 70 93 Q 70 130 75 160 L 125 160 Q 130 130 130 93" fill="rgba(122, 159, 191, 0.15)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <text x="100" y="130" font-size="12" fill="#a8c5d8" font-weight="bold" text-anchor="middle">PHARYNX</text>\
+                        <!-- Epiglottis -->\
+                        <ellipse cx="100" cy="95" rx="12" ry="8" fill="rgba(200, 112, 112, 0.3)" stroke="#c47070" stroke-width="2"/>\
+                        <text x="100" y="99" font-size="9" fill="#d08a8a" text-anchor="middle" font-weight="bold">Epiglottis</text>\
+                        <!-- Esophagus (food path) -->\
+                        <path d="M 125 160 Q 140 190 145 220" fill="none" stroke="#d08a8a" stroke-width="3"/>\
+                        <text x="150" y="190" font-size="10" fill="#d08a8a">Food/Liquid</text>\
+                        <!-- Trachea (air path) -->\
+                        <path d="M 75 160 Q 60 190 55 220" fill="none" stroke="#4a9d6f" stroke-width="3"/>\
+                        <text x="40" y="190" font-size="10" fill="#4a9d6f">Air</text>\
+                        <!-- Lungs indicator -->\
+                        <ellipse cx="55" cy="250" rx="15" ry="20" fill="none" stroke="#7a9fb5" stroke-width="1.5" opacity="0.5"/>\
+                        <ellipse cx="145" cy="250" rx="15" ry="20" fill="none" stroke="#7a9fb5" stroke-width="1.5" opacity="0.5"/>\
+                        <text x="100" y="275" font-size="10" fill="#888888" text-anchor="middle">Dual pathway system</text>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 7: Larynx -->\
+        <div class="slide">\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <h2>Larynx (Voice Box)</h2>\
+                    <ul>\
+                        <li>The larynx, or voice box, sits between the pharynx (throat) and the trachea (windpipe).</li>\
+                        <li>It is best known for <strong>producing sound,</strong> but it also plays a <strong>critical role in protecting the airway.</strong></li>\
+                        <li>Inside the larynx are the <strong>vocal cords,</strong> which vibrate as air passes through them, allowing us to <strong>speak, laugh, sing, and communicate.</strong></li>\
+                    </ul>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="220" height="260" viewBox="0 0 220 260">\
+                        <!-- Larynx structure -->\
+                        <ellipse cx="110" cy="80" rx="45" ry="35" fill="rgba(122, 159, 191, 0.1)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <!-- Vocal cords -->\
+                        <path d="M 80 80 L 95 75 L 110 77 L 95 80 L 80 85 Z" fill="#c47070" opacity="0.6" stroke="#d08a8a" stroke-width="1.5"/>\
+                        <path d="M 140 80 L 125 75 L 110 77 L 125 80 L 140 85 Z" fill="#c47070" opacity="0.6" stroke="#d08a8a" stroke-width="1.5"/>\
+                        <text x="100" y="90" font-size="10" fill="#d08a8a" text-anchor="middle" font-weight="bold">Vocal Cords</text>\
+                        <!-- Airflow through -->\
+                        <path d="M 110 50 L 110 65" stroke="#7a9fb5" stroke-width="2" marker-end="url(#arrowhead1)"/>\
+                        <text x="115" y="58" font-size="9" fill="#7a9fb5">Air in</text>\
+                        <!-- Sound waves out -->\
+                        <circle cx="110" cy="30" r="8" fill="none" stroke="#4a9d6f" stroke-width="1"/>\
+                        <circle cx="110" cy="30" r="15" fill="none" stroke="#4a9d6f" stroke-width="1" opacity="0.5"/>\
+                        <path d="M 95 25 Q 95 20 100 20" stroke="#4a9d6f" stroke-width="2"/>\
+                        <path d="M 125 25 Q 125 20 120 20" stroke="#4a9d6f" stroke-width="2"/>\
+                        <text x="110" y="20" font-size="11" fill="#4a9d6f" text-anchor="middle" font-weight="bold">Sound</text>\
+                        <!-- Functions list -->\
+                        <text x="20" y="140" font-size="11" fill="#a8c5d8" font-weight="bold">Functions:</text>\
+                        <rect x="15" y="145" width="190" height="105" fill="none" stroke="#7a9fb5" stroke-width="1" opacity="0.3" rx="3"/>\
+                        <text x="25" y="165" font-size="10" fill="#c0c0c0">\uc0\u10003  Voice production (speaking)</text>\
+                        <text x="25" y="185" font-size="10" fill="#c0c0c0">\uc0\u10003  Sound control (laugh, sing)</text>\
+                        <text x="25" y="205" font-size="10" fill="#c0c0c0">\uc0\u10003  Airway protection</text>\
+                        <text x="25" y="225" font-size="10" fill="#c0c0c0">\uc0\u10003  Prevents food aspiration</text>\
+                        <defs>\
+                            <marker id="arrowhead1" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">\
+                                <polygon points="0 0 10 5 0 10" fill="#7a9fb5"/>\
+                            </marker>\
+                        </defs>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 8: Trachea -->\
+        <div class="slide">\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <h2>Trachea (Windpipe)</h2>\
+                    <ul>\
+                        <li>The trachea, commonly called the windpipe, is a <strong>flexible tube about 4\'965 inches long</strong> that carries air from the larynx to the lungs.</li>\
+                        <li>The inside of the trachea is lined with <strong>mucus and tiny hair-like structures called cilia.</strong> Together, they trap dust, bacteria, and other particles.</li>\
+                        <li>The cilia constantly move these trapped particles <strong>upward toward the throat,</strong> where they can be coughed out or swallowed.</li>\
+                        <li>Near the lungs, the trachea divides into the <strong>right and left primary bronchi,</strong> sending air into each lung.</li>\
+                    </ul>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="200" height="300" viewBox="0 0 200 300">\
+                        <!-- Trachea main tube -->\
+                        <path d="M 70 30 L 65 100 L 70 180 L 130 180 L 135 100 L 130 30" fill="rgba(122, 159, 191, 0.1)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <!-- Cartilage rings -->\
+                        <circle cx="100" cy="60" r="25" fill="none" stroke="#a8c5d8" stroke-width="2"/>\
+                        <circle cx="100" cy="90" r="25" fill="none" stroke="#a8c5d8" stroke-width="2"/>\
+                        <circle cx="100" cy="120" r="25" fill="none" stroke="#a8c5d8" stroke-width="2"/>\
+                        <circle cx="100" cy="150" r="25" fill="none" stroke="#a8c5d8" stroke-width="2"/>\
+                        <text x="135" y="90" font-size="9" fill="#a8c5d8">Cartilage</text>\
+                        <!-- Cilia lining -->\
+                        <line x1="70" y1="50" x2="60" y2="45" stroke="#4a9d6f" stroke-width="1.5"/>\
+                        <line x1="70" y1="65" x2="60" y2="62" stroke="#4a9d6f" stroke-width="1.5"/>\
+                        <line x1="70" y1="80" x2="60" y2="78" stroke="#4a9d6f" stroke-width="1.5"/>\
+                        <line x1="70" y1="110" x2="60" y2="108" stroke="#4a9d6f" stroke-width="1.5"/>\
+                        <text x="45" y="75" font-size="9" fill="#4a9d6f" font-weight="bold">Cilia</text>\
+                        <!-- Particles being moved -->\
+                        <circle cx="75" cy="140" r="2" fill="#d08a8a"/>\
+                        <circle cx="80" cy="130" r="2" fill="#d08a8a"/>\
+                        <circle cx="85" cy="120" r="2" fill="#d08a8a"/>\
+                        <path d="M 85 120 Q 80 100 75 80" stroke="#d08a8a" stroke-width="1" stroke-dasharray="2,2"/>\
+                        <text x="100" y="200" font-size="10" fill="#a8c5d8" text-anchor="middle">Movement toward throat</text>\
+                        <!-- Bronchi split -->\
+                        <path d="M 65 180 L 45 220" stroke="#7a9fb5" stroke-width="3"/>\
+                        <path d="M 135 180 L 155 220" stroke="#7a9fb5" stroke-width="3"/>\
+                        <text x="30" y="235" font-size="9" fill="#a8c5d8">Left bronchus</text>\
+                        <text x="145" y="235" font-size="9" fill="#a8c5d8">Right bronchus</text>\
+                        <!-- Lungs -->\
+                        <ellipse cx="40" cy="260" rx="12" ry="18" fill="none" stroke="#7a9fb5" stroke-width="1.5" opacity="0.5"/>\
+                        <ellipse cx="160" cy="260" rx="12" ry="18" fill="none" stroke="#7a9fb5" stroke-width="1.5" opacity="0.5"/>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 9: Lungs -->\
+        <div class="slide">\
+            <div class="slide-layout">\
+                <div class="slide-content">\
+                    <h2>Lungs</h2>\
+                    <ul>\
+                        <li>The lungs are the <strong>primary organs of the respiratory system</strong> and are responsible for supplying oxygen to the body while removing carbon dioxide.</li>\
+                        <li>The <strong>right lung has three lobes,</strong> while the <strong>left lung has two lobes</strong> to make room for the heart.</li>\
+                        <li>Inside the lungs, the bronchi branch into smaller <strong>bronchioles,</strong> which end in millions of tiny air sacs called <strong>alveoli.</strong></li>\
+                        <li>The alveoli are where <strong>gas exchange occurs.</strong> Oxygen moves from the alveoli into the bloodstream, while carbon dioxide moves from the blood into the alveoli and is exhaled.</li>\
+                    </ul>\
+                </div>\
+                <div class="visual-aid">\
+                    <svg width="220" height="280" viewBox="0 0 220 280">\
+                        <!-- Heart outline -->\
+                        <ellipse cx="110" cy="50" rx="20" ry="25" fill="none" stroke="#c47070" stroke-width="2"/>\
+                        <text x="110" y="55" font-size="10" fill="#d08a8a" text-anchor="middle" font-weight="bold">Heart</text>\
+                        <!-- Left lung (2 lobes) -->\
+                        <ellipse cx="60" cy="120" rx="20" ry="45" fill="rgba(122, 159, 191, 0.15)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <line x1="60" y1="100" x2="60" y2="160" stroke="#a8c5d8" stroke-width="1.5" opacity="0.6"/>\
+                        <text x="45" y="250" font-size="11" fill="#a8c5d8" font-weight="bold">Left Lung</text>\
+                        <text x="50" y="263" font-size="9" fill="#888888">(2 lobes)</text>\
+                        <!-- Right lung (3 lobes) -->\
+                        <ellipse cx="160" cy="120" rx="20" ry="45" fill="rgba(122, 159, 191, 0.15)" stroke="#7a9fb5" stroke-width="2"/>\
+                        <line x1="155" y1="95" x2="155" y2="150" stroke="#a8c5d8" stroke-width="1.5" opacity="0.6"/>\
+                        <line x1="165" y1="95" x2="165" y2="150" stroke="#a8c5d8" stroke-width="1.5" opacity="0.6"/>\
+                        <text x="145" y="250" font-size="11" fill="#a8c5d8" font-weight="bold">Right Lung</text>\
+                        <text x="140" y="263" font-size="9" fill="#888888">(3 lobes)</text>\
+                        <!-- Alveoli clusters -->\
+                        <circle cx="50" cy="110" r="3" fill="#4a9d6f" opacity="0.7"/>\
+                        <circle cx="60" cy="105" r="2.5" fill="#4a9d6f" opacity="0.7"/>\
+                        <circle cx="70" cy="108" r="3" fill="#4a9d6f" opacity="0.7"/>\
+                        <circle cx="155" cy="110" r="3" fill="#4a9d6f" opacity="0.7"/>\
+                        <circle cx="165" cy="105" r="2.5" fill="#4a9d6f" opacity="0.7"/>\
+                        <circle cx="175" cy="108" r="3" fill="#4a9d6f" opacity="0.7"/>\
+                        <!-- Gas exchange arrows -->\
+                        <path d="M 50 100 L 35 85" stroke="#4a9d6f" stroke-width="2" marker-end="url(#arrowO2)"/>\
+                        <text x="25" y="92" font-size="9" fill="#4a9d6f" font-weight="bold">O\uc0\u8322 </text>\
+                        <path d="M 70 100 L 85 85" stroke="#d08a8a" stroke-width="2" marker-end="url(#arrowCO2)"/>\
+                        <text x="85" y="92" font-size="9" fill="#d08a8a" font-weight="bold">CO\uc0\u8322 </text>\
+                        <defs>\
+                            <marker id="arrowO2" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">\
+                                <polygon points="0 0 10 5 0 10" fill="#4a9d6f"/>\
+                            </marker>\
+                            <marker id="arrowCO2" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">\
+                                <polygon points="0 0 10 5 0 10" fill="#d08a8a"/>\
+                            </marker>\
+                        </defs>\
+                    </svg>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 10: Common Diseases -->\
+        <div class="slide">\
+            <h2>Common Diseases/Infections</h2>\
+            <div class="disease-box">\
+                <strong>Asthma</strong>\
+                <p>A chronic disease that causes inflammation and narrowing of the airways, making it difficult to breathe. Common symptoms include wheezing, coughing, chest tightness, and shortness of breath. Triggers include allergens, exercise, cold air, and respiratory infections.</p>\
+            </div>\
+            <div class="disease-box">\
+                <strong>Influenza (Flu)</strong>\
+                <p>A contagious viral infection that affects the nose, throat, and lungs. Symptoms include fever, chills, sore throat, muscle aches, cough, fatigue, and congestion. Severe cases can lead to pneumonia.</p>\
+            </div>\
+            <div class="disease-box">\
+                <strong>Lung Cancer</strong>\
+                <p>An uncontrolled growth of abnormal cells in the lungs, most commonly linked to smoking. Symptoms may include a chronic cough, coughing up blood, chest pain, unexplained weight loss, and shortness of breath.</p>\
+            </div>\
+        </div>\
+\
+        <!-- Slide 11: System Interactions -->\
+        <div class="slide">\
+            <h2>How It Interacts With Other Organs</h2>\
+            <div class="interaction-item">\
+                <strong>\uc0\u55358 \u56800  Brain Control:</strong> The brain automatically controls breathing by monitoring oxygen and carbon dioxide levels in the blood. It signals the diaphragm and other breathing muscles to adjust the breathing rate based on the body's needs.\
+            </div>\
+            <div class="interaction-item">\
+                <strong>\uc0\u10084 \u65039  Heart-Lung Partnership:</strong> The lungs and heart work together to deliver oxygen throughout the body. Oxygen enters the blood in the lungs and is pumped by the heart to every organ and tissue. At the same time, carbon dioxide is carried back to the lungs to be exhaled.\
+            </div>\
+            <div class="interaction-item">\
+                <strong>\uc0\u55357 \u56580  Kidney Cooperation:</strong> The respiratory system and kidneys work together to maintain the body's acid-base balance, which is essential for normal cell function.\
+            </div>\
+            <div class="interaction-item">\
+                <strong>\uc0\u55356 \u57213 \u65039  Digestive System Share:</strong> The respiratory and digestive systems share the pharynx (throat). During swallowing, the epiglottis closes over the airway to prevent food and liquids from entering the lungs.\
+            </div>\
+        </div>\
+\
+        <!-- Controls -->\
+        <div class="controls">\
+            <button onclick="previousSlide()">\uc0\u8592  Previous</button>\
+            <span class="slide-counter"><span id="current-slide">1</span> / <span id="total-slides">11</span></span>\
+            <button onclick="nextSlide()">Next \uc0\u8594 </button>\
+        </div>\
+    </div>\
+\
+    <script>\
+        let currentSlide = 0;\
+        const slides = document.querySelectorAll('.slide');\
+        const totalSlides = slides.length;\
+\
+        document.getElementById('total-slides').textContent = totalSlides;\
+\
+        function showSlide(n) \{\
+            slides[currentSlide].classList.remove('active');\
+            currentSlide = (n + totalSlides) % totalSlides;\
+            slides[currentSlide].classList.add('active');\
+            document.getElementById('current-slide').textContent = currentSlide + 1;\
+        \}\
+\
+        function nextSlide() \{\
+            showSlide(currentSlide + 1);\
+        \}\
+\
+        function previousSlide() \{\
+            showSlide(currentSlide - 1);\
+        \}\
+\
+        // Keyboard navigation\
+        document.addEventListener('keydown', (e) => \{\
+            if (e.key === 'ArrowRight') nextSlide();\
+            if (e.key === 'ArrowLeft') previousSlide();\
+        \});\
+    </script>\
+</body>\
+</html>}
